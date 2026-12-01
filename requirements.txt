@@ -1,5 +1,5 @@
-fastapi
-uvicorn
-python-multipart
-pdfplumber
-psycopg[binary]
+fastapi==0.141.1
+uvicorn==0.53.0
+python-multipart==0.0.32
+pdfplumber==0.11.10
+psycopg[binary]==3.3.6
